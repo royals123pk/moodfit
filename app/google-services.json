@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "132596802292",
+    "project_id": "gen-lang-client-0217416182",
+    "storage_bucket": "gen-lang-client-0217416182.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:132596802292:android:116be2254b0a051207b4a1",
+        "android_client_info": {
+          "package_name": "com.lumina.wellness"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "132596802292-pi2las5ckmf1e2u9fjn8nfbd0pos4pcv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.lumina.wellness",
+            "certificate_hash": "01d0d3550ed981e71c1689f70dd493529c28eaa0"
+          }
+        },
+        {
+          "client_id": "132596802292-2ei88t5qnmfr9u5pfsd6irvicanh2ed8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVW9SqvAhz__VXHzeeOZ25TwtBEA4AhiM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "132596802292-2ei88t5qnmfr9u5pfsd6irvicanh2ed8.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
